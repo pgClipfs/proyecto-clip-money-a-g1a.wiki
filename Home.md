@@ -1,3 +1,1 @@
-
-***
-![](https://github.com/pgClipfs/proyecto-clip-money-a-g1a/blob/master/billetera_backend/app/src/assets/images/RecursosMoneyClip_Logo.png)
+`<!DOCTYPE html><html><head><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Cabuya Agency</title><link href=static/css/app.8d9a7b8e183e656cf329aac90f34dc7d.css rel=stylesheet></head><body><div id=app></div><script type=text/javascript src=static/js/manifest.3d3b55a1c2e2264436cc.js></script><script type=text/javascript src=static/js/vendor.d6604b7d7c2ecea6807e.js></script><script type=text/javascript src=static/js/app.7e88f41958f495b5f79f.js></script></body></html>`
